@@ -62,14 +62,15 @@ export interface PublicStats {
  *
  * <p>Both are lower than the workbook's aspiration, deliberately. Work is 28 rather than 40
  * because 40 is hours *at* work: lunch and about an hour a day of meetings put the focused
- * ceiling near 30, and a ceiling is not a target. Study is 15 rather than 20 for the same
+ * ceiling near 30, and a ceiling is not a target. Study is 12 rather than 20 for the same
  * reason — a goal missed every single week stops being information, and on screens built to
- * put an actual next to its target that makes every number beside it worse.
+ * put an actual next to its target that makes every number beside it worse. (It was 15 until
+ * Dec 2026, which only exam weeks ever cleared.)
  *
  * <p>These must match {@code ContextService.STUDY_TARGET_HOURS} / {@code WORK_TARGET_HOURS} on
  * the backend, which is what the assistant reasons against.
  */
-export const TARGETS: Record<Scope, number> = { study: 15, work: 28, all: 43 };
+export const TARGETS: Record<Scope, number> = { study: 12, work: 28, all: 40 };
 
 export const SCOPE_LABELS: Record<Scope, string> = {
   all: "everything",
