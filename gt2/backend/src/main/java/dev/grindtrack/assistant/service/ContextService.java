@@ -53,13 +53,14 @@ public class ContextService {
    * restated in prose is a target that goes stale the day it changes.
    *
    * <p>Both were lowered from the workbook's aspiration to something a week can actually clear.
-   * <strong>Study is 15, not 20</strong>, and <strong>work is 28, not 40</strong>: 40 is hours at
+   * <strong>Study is 12, not 20</strong>, and <strong>work is 28, not 40</strong>: 40 is hours at
    * work, which is not the same as hours of focused work — lunch and an hour a day of meetings put
    * the ceiling near 30, and a ceiling is not a target. A goal missed every single week stops being
    * information, which on a screen built to put actuals next to targets makes every number beside
-   * it worse.
+   * it worse. Study came down again from 15 in Dec 2026: 15 was only cleared in exam weeks, and the
+   * 2027 plan puts the day job's production launch first. Revisit after a month of data.
    */
-  private static final double STUDY_TARGET_HOURS = 15;
+  private static final double STUDY_TARGET_HOURS = 12;
 
   private static final double WORK_TARGET_HOURS = 28;
 
